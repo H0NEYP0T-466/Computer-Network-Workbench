@@ -1,3 +1,7 @@
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Computer Network Workbench — Packet Tracer networking labs">
+</h1>
+
 <p align="center">
 
   <!-- Core -->
@@ -23,8 +27,6 @@
   ![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge)
 
 </p>
-
-# 🌐 Computer Network Workbench
 
 A comprehensive collection of Cisco networking lab exercises and configurations using Packet Tracer. Hands-on practice for networking students! 💻🔧
 
@@ -240,4 +242,4 @@ This project adheres to a [Code of Conduct](./CODE_OF_CONDUCT.md). By participat
 
 ---
 
-<p align="center">Made with ❤ by H0NEYP0T-466</p>
+<p align="center">Made with 🩵 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
