@@ -1,6 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc"><title id="title">Computer Network Workbench</title><desc id="desc">Original Packet Tracer-inspired simulation topology for a branch router, trunk link to Switch2-Branch, and VLAN 20 and VLAN 40 access network groups, derived from project switch configuration; schematic not a literal screenshot.</desc><rect width="1200" height="360" rx="15" fill="#ebf3f9"/><rect width="1200" height="87" rx="15" fill="#183b60"/><path d="M0 70h1200v17H0Z" fill="#183b60"/><g font-family="Arial,sans-serif"><text x="34" y="59" fill="#fff" font-size="50" font-weight="bold">Computer Network Workbench</text><text x="1169" y="56" text-anchor="end" fill="#b1d9fc" font-size="23">Packet Tracer labs</text>
-<g fill="#dce7ed" stroke="#90aebb" stroke-width="2"><rect x="28" y="107" width="324" height="206" rx="12"/><rect x="378" y="107" width="438" height="206" rx="12"/><rect x="840" y="107" width="331" height="206" rx="12"/></g>
-<g fill="#34577a" font-size="20" font-weight="bold"><text x="46" y="139">VLAN 20 · access</text><text x="858" y="139">VLAN 40 · access</text><text x="398" y="139">BRANCH SIMULATION</text></g>
-<g stroke="#4c708b" stroke-width="4" fill="none"><path d="M159 223h112v-36h107M271 223v58H159M816 187h105v36h112M921 223v58h112"/><path d="M597 177v43" stroke="#2879bc" stroke-dasharray="7 4"/></g>
-<g fill="#236fa5" stroke="#183e69" stroke-width="2"><rect x="390" y="154" width="415" height="48" rx="13"/><ellipse cx="597" cy="225" rx="62" ry="18"/><path d="M535 225v26c0 12 124 12 124 0v-26" fill="#4c98c8"/><ellipse cx="597" cy="251" rx="62" ry="18" fill="#377eaf"/></g><g fill="#fff"><rect x="412" y="173" width="15" height="10" rx="2"/><rect x="435" y="173" width="15" height="10" rx="2"/><rect x="458" y="173" width="15" height="10" rx="2"/><rect x="481" y="173" width="15" height="10" rx="2"/><rect x="504" y="173" width="15" height="10" rx="2"/><rect x="527" y="173" width="15" height="10" rx="2"/><rect x="550" y="173" width="15" height="10" rx="2"/></g><text x="790" y="183" fill="#fff" text-anchor="end" font-size="21" font-weight="bold">Switch2-Branch</text><text x="597" y="291" text-anchor="middle" fill="#24466e" font-size="20" font-weight="bold">Branch router</text><text x="680" y="232" fill="#1f5f91" font-size="16">TRUNK</text>
-<g fill="#f7fbfc" stroke="#377aa5" stroke-width="3"><rect x="62" y="189" width="97" height="62" rx="5"/><rect x="62" y="259" width="97" height="43" rx="5"/><rect x="1033" y="189" width="97" height="62" rx="5"/><rect x="1033" y="259" width="97" height="43" rx="5"/></g><g fill="#9bceed"><rect x="69" y="197" width="83" height="36" rx="2"/><rect x="69" y="266" width="83" height="28" rx="2"/><rect x="1040" y="197" width="83" height="36" rx="2"/><rect x="1040" y="266" width="83" height="28" rx="2"/></g><g fill="#31b97c"><circle cx="271" cy="223" r="7"/><circle cx="921" cy="223" r="7"/><circle cx="597" cy="202" r="6"/></g><text x="34" y="340" font-size="17" fill="#496987">Illustrative topology · trunk and access VLANs drawn from PROJECT/L2switch.txt</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Computer Network Workbench</title><desc id="d">Intertwined blue Ethernet cables with translucent modular plugs suggest hands-on network practice.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081f3c"/><stop offset="1" stop-color="#0b425b"/></linearGradient><linearGradient id="cable" x2="1" y2="0"><stop stop-color="#4c78c0"/><stop offset=".5" stop-color="#4fdbef"/><stop offset="1" stop-color="#196695"/></linearGradient><linearGradient id="plastic" x2=".8" y2="1"><stop stop-color="#c3f7ff"/><stop offset=".35" stop-color="#529ebd"/><stop offset="1" stop-color="#165477"/></linearGradient><radialGradient id="glow"><stop stop-color="#44bcdd" stop-opacity=".24"/><stop offset="1" stop-color="#44bcdd" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+<ellipse cx="884" cy="165" rx="308" ry="150" fill="url(#glow)"/>
+<path d="M760 300C668 230 710 161 862 197S1092 242 1044 148" fill="none" stroke="#041b36" stroke-width="46" stroke-linecap="round"/>
+<path d="M760 300C668 230 710 161 862 197S1092 242 1044 148" fill="none" stroke="url(#cable)" stroke-width="33" stroke-linecap="round"/>
+<path d="M1160 300C1137 186 840 282 825 150" fill="none" stroke="#061c34" stroke-width="42" stroke-linecap="round"/>
+<path d="M1160 300C1137 186 840 282 825 150" fill="none" stroke="#8cdadf" stroke-width="27" stroke-linecap="round"/>
+<g transform="translate(824 118) rotate(-27)">
+<rect x="-29" y="-5" width="58" height="57" rx="11" fill="#295d82" stroke="#7cdbe6" stroke-width="2"/>
+<rect x="-41" y="-78" width="82" height="87" rx="7" fill="url(#plastic)" stroke="#c1f7ff" stroke-width="2"/>
+<path d="M-24-78V-94H24V-78" fill="#70afcb" stroke="#baf1f4"/>
+<g stroke="#ffe199" stroke-width="4"><path d="M-27-74V-50M-19-74V-50M-11-74V-50M-3-74V-50M5-74V-50M13-74V-50M21-74V-50M29-74V-50"/></g>
+<path d="M-12-45H12V-3H-12Z" fill="#d9f7ff" opacity=".4"/>
+</g>
+<g transform="translate(1037 112) rotate(25)">
+<rect x="-29" y="-5" width="58" height="57" rx="11" fill="#316a82" stroke="#7cdbe6" stroke-width="2"/>
+<rect x="-41" y="-78" width="82" height="87" rx="7" fill="url(#plastic)" stroke="#c1f7ff" stroke-width="2"/>
+<path d="M-24-78V-94H24V-78" fill="#70afcb" stroke="#baf1f4"/>
+<g stroke="#ffe199" stroke-width="4"><path d="M-27-74V-50M-19-74V-50M-11-74V-50M-3-74V-50M5-74V-50M13-74V-50M21-74V-50M29-74V-50"/></g>
+<path d="M-12-45H12V-3H-12Z" fill="#d9f7ff" opacity=".4"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#e6f9ff" letter-spacing="-2"><text x="61" y="126" font-size="67">Computer Network</text><text x="60" y="194" font-size="70">Workbench</text></g><text x="65" y="239" font-size="25" font-family="Arial,sans-serif" fill="#a3dbe6">Hands-on networking labs.</text>
+</svg>
